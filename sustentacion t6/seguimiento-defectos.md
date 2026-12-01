@@ -2,6 +2,12 @@
 
 Registro persistente de los defectos reproducibles documentados en los ciclos T6. Las correcciones están en ramas separadas y **pendientes de integración**; no se afirma que estén en `main` ni verificadas en producción.
 
+## T6-D01 — Errores de lint
+
+- **Severidad:** Media: bloquea el control estático; impacto funcional no establecido.
+- **Estado:** Abierto, sin corrección en la ejecución registrada.
+- **Reproducción y resultado:** `npm run lint` terminó con 14 errores y 0 advertencias en el frontend del árbol de trabajo utilizado para la prueba; no se atribuye ese resultado al commit base. Detalle en el [reporte de ejecución](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/docs/t6-evidencia-20261121/docs/agentes/T6_EVIDENCIA.md).
+
 ## T6-D02 — Encabezado mixto I/E
 
 - **Severidad:** Media, valoración técnica: el formulario podía reconstruir el encabezado con una ubicación incorrecta y alterar el texto al aplicarlo.
@@ -45,7 +51,7 @@ Registro persistente de los defectos reproducibles documentados en los ciclos T6
 1. Al reportar un defecto, agrega un ID único y anota solo pasos y resultados comprobados, además de severidad y su justificación técnica.
 2. Usa `Abierto`, `En corrección` o `Corregido en rama; integración pendiente`, según corresponda. No marques integrado hasta comprobar la rama de destino; no afirmes pruebas de producción sin evidencia.
 3. Al corregir, registra la rama y el commit, repite la misma prueba y anota el resultado antes/después y la fecha.
-4. Conserva los enlaces a la evidencia publicada y actualiza la fila del punto 10 en el README de sustentación. Confirma con el instructor si acepta el seguimiento en archivo; el registro no implica su aprobación.
+4. Conserva los enlaces a la evidencia publicada y actualiza la fila del punto 10 en el README de sustentación.
 
 ## Referencias T6
 

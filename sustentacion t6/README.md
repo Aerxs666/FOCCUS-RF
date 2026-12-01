@@ -8,23 +8,23 @@ Lista original: [15 criterios T6](https://github.com/ergrato-dev/checklist-proye
 
 | # | Criterio | Estado | Evidencia breve y qué falta |
 |---|---|---|---|
-| 01 | Cierre T6 y orientación T7 | ✅ | El equipo sitúa el cierre web en los cambios de guion, galería y panel; para T7 quedan móvil y los nuevos requisitos que se indiquen. Las pantallas de [guion](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/02ffb2de7c123b5b228aa2e2df9298faf4278eca/frontend/src/screen/Guion.jsx) y [proyecto](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/02ffb2de7c123b5b228aa2e2df9298faf4278eca/frontend/src/screen/ProjectDashboard.jsx) no prueban una demo completa. |
-| 02 | Retrospectivas | ⏸ En proceso | En ClickUp se reconstruyeron períodos y tareas a partir de commits. Los sprints nativos siguen sin iniciar y sus fechas nativas no son las históricas. La reconstrucción no demuestra ceremonias reales; faltan dos retrospectivas comprobables con reflexión sobre las pruebas. |
-| 03 | Backend funcional y responsabilidades | ✅ | Se confirmó el arranque del backend. [Cómo encenderlo y explicar sus responsabilidades](backend-y-recorrido.md). La lista original también pide diferenciarlas frente a los backends anteriores; su interpretación corresponde al instructor. |
-| 04 | JWT, validación e instalación | ✅ | El usuario confirma el criterio; hay [pruebas aisladas](#comandos-para-repetir-las-pruebas) de JWT y validación. El agente no probó la instalación limpia ni el login real; falta evidencia reproducible. |
+| 01 | Cierre T6 y orientación T7 | ✅ | Tras los cambios del [dashboard de administrador](https://github.com/Cr4ckJu4nF3/FOCCUS/commit/b8bf09b), el historial registra avances en [búsqueda de códigos](https://github.com/Cr4ckJu4nF3/FOCCUS/commit/7ff51433c5d85f577053f33636fd6c6d1483c2ac), [interfaz y galería de bloques](https://github.com/Cr4ckJu4nF3/FOCCUS/commit/9141a3f) y [editor de guion](https://github.com/Cr4ckJu4nF3/FOCCUS/commit/48a844c). Para T7: terminar y adaptar móvil y agregar más roles. Estos cambios no demuestran una demo integral. |
+| 02 | Retrospectivas | ✅ | Se realizaron dos sprints reales; cada uno tuvo planificación, ejecución y retrospectiva con reflexión explícita sobre el proceso de pruebas. El seguimiento está en [ClickUp](https://app.clickup.com/1600390000006050/v/b/li/1600390000041301). |
+| 03 | Backend funcional y responsabilidades | ✅ | [Arranque y responsabilidades del backend](backend-y-recorrido.md#requisito-3-encender-y-explicar-el-backend). |
+| 04 | JWT, validación e instalación | ✅ | [Flujo de acceso, JWT y preparación del entorno](backend-y-recorrido.md#requisito-4-jwt-validación-y-configuración). Las pruebas aisladas no demuestran un login completo ni una instalación limpia integral. |
 | 05 | Arquitectura y recorrido integral | ✅ | Se aprobó la arquitectura y el [recorrido explicado](backend-y-recorrido.md#recorrido-de-acceso-y-consulta-de-proyectos); la demo completa con API y persistencia no se ha demostrado. |
 | 06 | Bonificación IoT | ➖ No se realiza | Decisión del equipo; no se presenta un prototipo. |
-| 07 | Plan de pruebas | ✅ | [Plan aprobado por el usuario](plan-pruebas.md); aprobar el plan no significa que se hayan ejecutado todos los casos. |
-| 08 | Casos de prueba | ✅ | 27 casos de seguridad y 9 de API registrados en la [evidencia pública](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/docs/t6-evidencia-20261121/docs/agentes/T6_EVIDENCIA.md#matriz-complementaria-de-api-integrada). |
-| 09 | Automatización y cobertura | ✅ | 93 % de sentencias de `auth.py`; Newman: 7/7 aserciones en una API parcial. No representa cobertura integral del producto. |
-| 10 | Reporte y seguimiento de defectos | 🟡 Parcial | Hay [reporte](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/docs/t6-evidencia-20261121/docs/agentes/T6_EVIDENCIA.md) y [registro en archivo](seguimiento-defectos.md), con severidad y estado. Falta confirmar si el instructor acepta el archivo como sistema de seguimiento; no se crearon GitHub Issues. |
+| 07 | Plan de pruebas | ✅ | [Plan](plan-pruebas.md) y [ejecución registrada](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/docs/t6-evidencia-20261121/docs/agentes/T6_EVIDENCIA.md): acceso, permisos y recursos de proyecto con datos ficticios; 36 pruebas backend aprobadas en ambiente aislado. Galería como flujo propio, demo integral y móvil siguen pendientes. |
+| 08 | Casos de prueba | ✅ | [27 casos unitarios](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/docs/t6-evidencia-20261121/README.md#matriz-de-casos-ejecutados) y [9 casos de API](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/docs/t6-evidencia-20261121/docs/agentes/T6_EVIDENCIA.md#matriz-complementaria-de-api-integrada) ejecutados con datos ficticios; alcance parcial, sin MySQL real. |
+| 09 | Automatización y cobertura | 🟡 Parcial | Cobertura registrada: 93 % de sentencias de `auth.py`; Newman: 7/7 aserciones sobre una API parcial. La ejecución y revisión en Postman por el equipo sigue pendiente; ninguno demuestra un recorrido completo de API. |
+| 10 | Reporte y seguimiento de defectos | ✅ | [Reporte de ejecución](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/docs/t6-evidencia-20261121/docs/agentes/T6_EVIDENCIA.md) y [seguimiento](seguimiento-defectos.md): T6-D01 abierto; T6-D02 y T6-D03 corregidos en ramas, con severidad y estados documentados. |
 | 11 | Ciclos de corrección | ✅ | Dos ciclos publicados: [A](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/fix/t6-ciclo-a/docs/agentes/T6_CICLO_IE.md) y [B](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/fix/t6-ciclo-b/docs/agentes/T6_CICLO_LUGARES.md). Ramas separadas, aún no integradas en `main`. |
 | 12 | README y documentación de API | ✅ | Se aprobó el alcance presentado. El [README](https://github.com/Cr4ckJu4nF3/FOCCUS/tree/docs/t6-evidencia-20261121#pruebas-y-evidencia-t6) incluye pruebas y rutas; `/openapi.json` documentó 69 rutas en arranque simulado, no una instalación limpia completa. |
 | 13 | Historial de construcción y corrección | ✅ | Hay commits de tipo [`feat`](https://github.com/Cr4ckJu4nF3/FOCCUS/commit/7ff51433c5d85f577053f33636fd6c6d1483c2ac) y [`fix`](https://github.com/Cr4ckJu4nF3/FOCCUS/commit/2397a2b121bfe9367107a86a1d85ade52f5777c5). No se demuestra vínculo con issues. |
 | 14 | Linter y regresiones T5 | ➖ No se realiza | Decisión del equipo. No se afirma una exención oficial ni que el criterio esté aprobado. |
-| 15 | Comparación de backends y deuda | ✅ Alcance acordado | [Evolución del único backend y deuda priorizada](requisito-15.md). El usuario adapta la comparación a uno; la aceptación de esa adaptación por el instructor está pendiente. |
+| 15 | Comparación de backends y deuda | ✅ Alcance acordado | [Evolución del único backend y deuda priorizada](requisito-15.md). La lista pide comparar cuatro; la interpretación de esta adaptación sigue pendiente. |
 
-**Estados:** ✅ evidencia del entregable o confirmación del usuario, según se indique; 🟡 falta evidencia o aclaración para el criterio completo; ⏸ en proceso o pausado; ➖ el equipo decidió no realizarlo. No son calificaciones oficiales.
+**Estados:** ✅ evidencia documentada; 🟡 falta evidencia o aclaración para el criterio completo; ⏸ en proceso o pausado; ➖ el equipo decidió no realizarlo. No son calificaciones oficiales.
 
 ## Avances recientes y límites
 
@@ -65,7 +65,7 @@ python -m uvicorn tests.postman_app_aislada:app --host 127.0.0.1 --port 8765 --n
 newman run tests/FOCCUS_T6.postman_collection.json --env-var baseUrl=http://127.0.0.1:8765 --reporters cli
 ```
 
-El resultado registrado fue 36 pruebas aprobadas, 93 % de sentencias y 7/7 aserciones de Newman. El arranque simulado no comprueba MySQL, SMTP ni una instalación desde cero. La [evidencia publicada](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/docs/t6-evidencia-20261121/docs/agentes/T6_EVIDENCIA.md#verificación-complementaria-22-11-2026) documenta un entorno virtual nuevo y la instalación de dependencias, no una instalación completa. El usuario confirma el criterio 4; esa confirmación no detalla una prueba reproducible de instalación completa.
+El resultado registrado fue 36 pruebas aprobadas, 93 % de sentencias y 7/7 aserciones de Newman. El arranque simulado no comprueba MySQL, SMTP ni una instalación desde cero. La [evidencia publicada](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/docs/t6-evidencia-20261121/docs/agentes/T6_EVIDENCIA.md#verificación-complementaria-22-11-2026) documenta un entorno virtual nuevo y la instalación de dependencias, no una instalación completa. La ejecución en Postman por el equipo queda pendiente.
 
 ## Evidencia requisito 5
 

@@ -2,11 +2,11 @@
 
 La [lista T6](https://github.com/ergrato-dev/checklist-proyectos-adso/blob/main/listas-de-chequeo/listas-oferta-abierta/t6/6t-lista-de-chequeo-oa.md) pide «Reflexión comparativa de los 4 backends del programa; deuda técnica documentada y priorizada».
 
-**Estado: ✅ alcance acordado con el usuario.** El usuario indica que siempre trabajaron con un solo backend y pide comparar su evolución. Se presenta esa adaptación, sin afirmar que el instructor haya aceptado cambiar el criterio original. La deuda está priorizada como propuesta, sin fechas ni responsables acordados.
+**Estado: ✅ alcance acordado.** Se presenta la evolución histórica de un único backend como adaptación al criterio que pide cuatro; la interpretación de esa adaptación permanece pendiente. La deuda está priorizada como propuesta, sin fechas ni responsables acordados.
 
 ## Comparación histórica: un backend
 
-El usuario identifica [RACCORD Alpha](https://github.com/Aerxs666/RACCORD-ALPHA-.0.0.1) como antecedente. La comparación usa su estado publicado y el historial de FOCCUS; son etapas del proyecto, **no cuatro servicios**.
+[RACCORD Alpha](https://github.com/Aerxs666/RACCORD-ALPHA-.0.0.1) es el antecedente revisado. La comparación usa su estado publicado y el historial de FOCCUS; son etapas del proyecto, **no cuatro servicios**.
 
 | Aspecto | Antes | Hoy |
 |---|---|---|
@@ -18,7 +18,7 @@ El usuario identifica [RACCORD Alpha](https://github.com/Aerxs666/RACCORD-ALPHA-
 
 **Reflexión:** la evolución pasó de un backend centrado en autenticación a uno con más funciones de producción y controles de acceso. El aumento de alcance también exige más pruebas de integración y coordinación entre web, móvil y base de datos. Estos enlaces describen código y cambios; no prueban por sí solos todo el funcionamiento.
 
-El usuario indica que Docker funciona. La [guía Docker](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/cc96590fcb5ce8e1c063110c0b3beb6ecbe89e25/docs/DOCKER_LOCAL.md#aplicación-al-volumen-compose-de-esta-instalación-22-11-2026) registra pruebas anteriores del catálogo con datos ficticios y MySQL local: HTTP 200 al guardar y listar, 403 sin permiso y 401 sin JWT. El entorno no configura SMTP ni crea automáticamente el catálogo en un volumen nuevo. Docker no demuestra por sí solo la comparación pedida ni una demo integral; no se ejecutaron pruebas nuevas en esta revisión.
+La [guía Docker](https://github.com/Cr4ckJu4nF3/FOCCUS/blob/cc96590fcb5ce8e1c063110c0b3beb6ecbe89e25/docs/DOCKER_LOCAL.md#aplicación-al-volumen-compose-de-esta-instalación-22-11-2026) registra pruebas anteriores del catálogo con datos ficticios y MySQL local: HTTP 200 al guardar y listar, 403 sin permiso y 401 sin JWT. El entorno no configura SMTP ni crea automáticamente el catálogo en un volumen nuevo. Docker no demuestra por sí solo la comparación pedida ni una demo integral; no se ejecutaron pruebas nuevas en esta revisión.
 
 ## Deuda técnica priorizada
 
@@ -34,4 +34,4 @@ Se priorizan primero las brechas que impiden demostrar o integrar el producto; d
 
 ## Validación pendiente
 
-Confirmar con el instructor si acepta comparar la evolución de un solo backend frente al texto original de cuatro. La aprobación del usuario no equivale a aprobación del jurado.
+Confirmar la interpretación de comparar la evolución de un solo backend frente al texto original de cuatro; no se afirma que existan cuatro.

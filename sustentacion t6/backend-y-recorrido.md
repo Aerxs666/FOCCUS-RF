@@ -28,6 +28,20 @@ Abrir `http://127.0.0.1:8000/docs` para mostrar las rutas; detener con `Ctrl+C`.
 
 **Precaución:** el arranque se conecta a la base configurada y `main.py` ejecuta `Base.metadata.create_all`; puede crear tablas faltantes. Usar solo un ambiente autorizado. Abrir `/docs` no demuestra por sí solo todos los flujos.
 
+## Requisito 4: JWT, validación y configuración
+
+Para preparar la configuración del backend, desde `FOCCUS\backend\api_usuarios`, copiar la plantilla **solo si aún no existe `.env`**:
+
+```powershell
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+```
+
+Completar `.env` localmente para un ambiente autorizado: conexión de BD, correo y configuración JWT, según `.env.example`. Usar valores propios de prueba cuando corresponda; nunca mostrar, compartir ni versionar el archivo, contraseñas, claves o tokens. La plantilla no prueba que una instalación limpia esté completa. El arranque descrito arriba puede modificar la base configurada.
+
+El archivo usa una variable por línea (`NOMBRE=valor`). `.env.example` enumera `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD` y `DB_NAME` para la base; `MAIL_USER`, `MAIL_PASSWORD` y `CONTACT_EMAIL` para el correo; y `JWT_SECRET_KEY` y `JWT_EXPIRE_MINUTES` para firmar y dar duración al token. Copiar la plantilla no basta: configurar valores locales válidos para el entorno de prueba, usar una clave JWT privada y fuerte, y no reemplazar un `.env` que ya exista.
+
+El recorrido siguiente muestra las rutas reales de login, 2FA y proyectos. Después de verificar el código, el cliente envía `Authorization: Bearer <token>` en cada solicitud protegida; el backend valida el JWT y los permisos. Las pruebas aisladas de JWT y validación están en la [matriz T6](README.md#comandos-para-repetir-las-pruebas); no demuestran login real completo ni infraestructura real.
+
 ## Recorrido de acceso y consulta de proyectos
 
 Ejemplo: usuario con cuenta activa y rol distinto de administrador. Después de verificar el código, abre la lista de sus proyectos. Los nombres de las rutas son los del código, no datos reales.

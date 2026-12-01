@@ -28,7 +28,7 @@ Se indicó que la adaptación y verificación móvil se orientan a T7. El alcanc
 | Criterio | Avance documental | Pendiente |
 |---|---|---|
 | 1 | Esta visión de cierre separa lo observado de lo pendiente. | Equipo: definir alcance, responsables y decisión real de cierre. |
-| 2 | En ClickUp se reconstruyeron períodos y tareas a partir de commits. Los sprints nativos siguen sin iniciar y sus fechas no son las históricas. | Comprobar dos retrospectivas con reflexión sobre pruebas; la reconstrucción no demuestra ceremonias reales. |
+| 2 | Se realizaron dos sprints reales; cada uno tuvo planificación, ejecución y retrospectiva con reflexión explícita sobre el proceso de pruebas. El seguimiento está en [ClickUp](https://app.clickup.com/1600390000006050/v/b/li/1600390000041301). | — |
 | 3 | Se confirmó el arranque y se aprobó explicar las responsabilidades del backend. Ver [recorrido](../sustentacion%20t6/backend-y-recorrido.md). | La interpretación de la comparación con backends anteriores corresponde al instructor. |
 | 5 | Se aprobó la [arquitectura](../diagramas/README.md#arquitectura) y el recorrido explicado. | Ejecutar y registrar la [demo integral](demo-t6.md), incluida la parte móvil si se presenta. |
 | 12 | Se aprobó el alcance presentado del [README y la API](api-y-commits-t6.md#api-e-instalación-criterio-12). | La instalación limpia y la integración completa no se han demostrado. |
