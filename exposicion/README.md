@@ -1,6 +1,6 @@
 # Guía de exposición
 
-Para T6 consulta el [cierre](cierre-t6.md), la [demo propuesta](demo-t6.md), la [API y los commits](api-y-commits-t6.md) y la [deuda priorizada](deuda-tecnica-t6.md). La demo integral y la integración móvil siguen sin verificarse.
+Para T6 consulta el [cierre](cierre-t6.md), la [demo propuesta](demo-t6.md), la [API y los commits](api-y-commits-t6.md), la [guía paso a paso de demostraciones](guia-demostraciones-t6.md) y la [deuda priorizada](deuda-tecnica-t6.md). La demo integral y la integración móvil siguen sin verificarse.
 
 Esquema base de 10 a 15 minutos. Los datos de acceso están en `privado/` (no se sube a git).
 
